@@ -1,0 +1,1 @@
+Om de survey data te kunnen opschonen, moest ik eerst zorgen dat ik toegang had tot de data. Ik heb van de .JSON file een .JS file gemaakt met daarin `const = data [{ alle resultaten stonden hierin...}]`
