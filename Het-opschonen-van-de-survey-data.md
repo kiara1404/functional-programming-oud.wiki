@@ -22,4 +22,18 @@ Dit was leuk om op te vragen maar is niet handig om elke keer statische regels c
         console.log(alleAntwoorden)
 
 
-Ik heb uiteindelijk de functie overgenomen met bijna dezelfde variabelen namen omdat ik het nog vrij lastig vind om zelf goede namen te bedenken...
+Daarna heb ik de code van Laurens overgenomen waarin de bovenstaande code in een functie gezet wordt. 
+
+      let onderwerpNaam = "hobbies"
+      let alleAntwoorden= getAnswerforQuestion(surveyAnswers,onderwerpNaam)
+
+      console.log(alleAntwoorden)
+
+      function getAnswerforQuestion(answers, question){
+          let answersForQuestion = [];
+          for (answer of answers){
+              answersForQuestion.push(answer[question])
+          }
+          return answersForQuestion      
+      }
+
