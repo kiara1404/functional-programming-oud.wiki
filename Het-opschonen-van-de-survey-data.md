@@ -8,17 +8,17 @@ Hier heb ik  ik de de antwoorden die woorden bevatten, allemaal kleine letters g
 Om verder te oefenen wil ik het antwoord 'Geen studieschuld' vervangen door 'n.v.t.'. Ik heb eerst zelf geprobeerd om de antwoorden te selecteren met .startsWith('g') maar het lukte mij niet alleen. Ik heb dit toen in mijn support groepje voorgelegd en Vincent heeft mij met deze code geholpen. 
 
 
-      let filterData = []
+      let filterData = [] // nieuwe array om de resultaten in te doen
 
-      lowerCaseData.forEach(newData => {
+      lowerCaseData.forEach(newData => {  // loopt over de antwoorden
    
-          if(newData.startsWith('g')){
-              console.log(newData);
-              newData = 'n.v.t.';
-              filterData.push(newData)
+          if(newData.startsWith('g')){    // kijkt welke antwoorden met de 'g' beginnen
+              console.log(newData);      // check om te kijken of het goed gaat
+              newData = 'n.v.t.';        // vervangende data
+              filterData.push(newData).  // wordt in de nieuwe array gezet
            }
            else{
-            filterData.push(newData)
+            filterData.push(newData)    de rest wordt ook naar de nieuwe array gepusht
           }
       })
       console.log(filterData)
