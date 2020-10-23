@@ -5,7 +5,7 @@ Hier heb ik  ik de de antwoorden die woorden bevatten, allemaal kleine letters g
      let toLowerCase = surveyAnswers.map(answers => answers[onderwerpNaam].toLowerCase())
      console.log(toLowerCase)
 
-Om verder te oefenen wil ik het antwoord 'Geen studieschuld' vervangen door 'n.v.t.'. Ik heb eerst zelf geprobeerd om de antwoorden te selecteren met .startsWith('g') maar het lukte mij niet alleen. Ik heb dit toen in mijn support groepje voorgelegd en Vincent heeft mij met deze code geholpen. 
+Om verder te oefenen wil ik het antwoord 'Geen studieschuld' vervangen door 'n.v.t.'. Ik heb eerst zelf geprobeerd om de antwoorden te selecteren met .startsWith('g') maar het lukte mij niet. Ik heb dit toen in mijn support groepje voorgelegd en Vincent heeft mij met deze code geholpen. 
 
 
       let filterData = [] // nieuwe array om de resultaten in te doen
@@ -22,3 +22,6 @@ Om verder te oefenen wil ik het antwoord 'Geen studieschuld' vervangen door 'n.v
           }
       })
       console.log(filterData)
+
+
+
