@@ -7,5 +7,5 @@
 [Asynch/Await]() 
 
 ## **CLEAN DATA**   
-[Verbinden met surveydata](https://github.com/kiara1404/functional-programming/wiki/Het-opschonen-van-de-survey-data) 
-[Cleanen surveydata](https://github.com/kiara1404/functional-programming/wiki/Het-verbinden-met-de-surveydata) 
+[Verbinden met surveydata](https://github.com/kiara1404/functional-programming/wiki/Het-verbinden-met-de-surveydata) 
+[Cleanen surveydata](https://github.com/kiara1404/functional-programming/wiki/Het-opschonen-van-de-survey-data) 
