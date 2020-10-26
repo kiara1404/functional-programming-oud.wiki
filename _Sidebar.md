@@ -2,7 +2,7 @@
 
 ## **RESEARCH**    
 [Wat is Functional Programming?](https://github.com/kiara1404/functional-programming/wiki/Functional-programming)   
-[Map/Filter]()  
+[Map/Filter](https://github.com/kiara1404/functional-programming/wiki/Map-Filter-in-JavaScript)  
 [Promises]()   
 [Asynch/Await]() 
 
