@@ -1,7 +1,7 @@
 ## [**HOME**](https://github.com/kiara1404/functional_programming/wiki)    
 
 ## **RESEARCH**    
-[Wat is Functional Programming?]()   
+[Wat is Functional Programming?](https://github.com/kiara1404/functional-programming/wiki/Functional-programming)   
 [Map/Filter]()  
 [Promises]()   
 [Asynch/Await]() 
