@@ -33,3 +33,10 @@ console.log(names)
 
 
 ### Sources
+Array.prototype.map(). (2020, 8 oktober). Geraadpleegd op 26 oktober 2020, van https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/map    
+
+Fun Fun Function. (2015a, 21 juni). Higher-order functions - Part 1 of Functional Programming in JavaScript [Videobestand]. Geraadpleegd van https://www.youtube.com/watch?v=BMUiFMZr7vk&t=184s    
+
+Fun Fun Function. (2015b, 28 juni). Map - Part 2 of Functional Programming in JavaScript [Videobestand]. Geraadpleegd van https://www.youtube.com/watch?v=bCqtb-Z5YGQ&t=243s    
+
+JavaScript Array map() Method. (z.d.). Geraadpleegd op 26 oktober 2020, van https://www.w3schools.com/jsref/jsref_map.asp
