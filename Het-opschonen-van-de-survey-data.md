@@ -24,6 +24,28 @@ Om verder te oefenen wil ik het antwoord 'Geen studieschuld' vervangen door 'n.v
       console.log(filterData)
 ```
 
+```javascript
+// Zin/antwoorden opsplitsen in array van woorden
+// loop over de array van woorden
+// Van elk nieuw woord in de array moet de eerste letter een hoofdletter worden
+// Breng de woorden weer samen in een zin
+
+//oefenen met simpelere data:
+
+const heleZin = 'Dit is een hele zin'; 
+
+//splitsen:
+const zinGesplitst = heleZin.split(" ");
+console.log(zinGesplitst) // controle in console
+
+const hoofdLetters = zinGesplitst.map(function(word) {
+    return word[0].toUpperCase() + word.substring(1)
+})
+
+console.log(hoofdLetters.join(" ")) 
+
+
+```
 
 
 
