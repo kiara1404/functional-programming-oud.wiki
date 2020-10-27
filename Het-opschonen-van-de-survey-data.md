@@ -51,7 +51,7 @@ const hoofdLetters = zinGesplitst.map(function(word) {
 console.log(hoofdLetters.join(" ")) 
 
 ```
-
+##### oefenen met één antwoord uit de survey data
 ```javascript
 
 //oefenen met een antwoord van de survey data
@@ -74,5 +74,7 @@ console.log(samenvoegen)
 
 ### Bronnen
 Pit, C. (2020, 26 augustus). How to Capitalize the First Letter of Each Word in JavaScript – a JS Uppercase Tutorial. Geraadpleegd op 27 oktober 2020, van https://www.freecodecamp.org/news/how-to-capitalize-words-in-javascript/    
+
+Remove empty elements from an array in Javascript. (2008, 11 november). Geraadpleegd op 27 oktober 2020, van https://stackoverflow.com/questions/281264/remove-empty-elements-from-an-array-in-javascript
 
 
