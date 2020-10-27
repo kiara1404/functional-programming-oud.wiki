@@ -44,9 +44,27 @@ const hoofdLetters = zinGesplitst.map(function(word) {
 
 console.log(hoofdLetters.join(" ")) 
 
-
 ```
 
+```javascript
+
+//oefenen met een antwoord van de survey data
+onderwerpNaam = "lievelingsMuziekNummer";
+let onderwerp = getAnswerforQuestion(surveyAnswers,onderwerpNaam);
+console.log(onderwerp);
+
+heleZin = onderwerp[0]
+console.log(heleZin)
+let zinGesplitst = onderwerp[0].split(" ") 
+
+let hoofdLetters = zinGesplitst.map(function(hoofdletter) {
+    return hoofdletter[0].toUpperCase() + hoofdletter.substring(1)
+})
+console.log(hoofdLetters)
+
+let samenvoegen = hoofdLetters.join(" ");
+console.log(samenvoegen)
+```
 
 ### Bronnen
 Pit, C. (2020, 26 augustus). How to Capitalize the First Letter of Each Word in JavaScript – a JS Uppercase Tutorial. Geraadpleegd op 27 oktober 2020, van https://www.freecodecamp.org/news/how-to-capitalize-words-in-javascript/    
