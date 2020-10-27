@@ -71,6 +71,23 @@ console.log(hoofdLetters)
 let samenvoegen = hoofdLetters.join(" ");
 console.log(samenvoegen)
 ```
+Ik wist niet zo goed waar ik moest beginnen om ervoor te zorgen dat ik over alle antwoorden in de column kon loopen. Ik wist dat ik er een functie van moest schrijven en iets met .forEach() kon doen maar dit lukte mij niet zelf. Toen heb dit voorgelegd in mijn supportgroepje en hebben Vincent en Roeland mij geholpen om tot een goed werkende functie te komen.    
+```javascript
+function zinnenSplitsen(){
+  let gesplitseAntwoorden = alleAntwoorden.forEach(inzending => {
+    let zinGesplitst = inzending.split(" ");
+
+    let hoofdLetters = zinGesplitst.map(function(hoofdletter) {
+        return hoofdletter[0].toUpperCase() + hoofdletter.substring(1)
+        
+        
+    })
+    let samenvoegen = hoofdLetters.join(" ");
+    console.log(samenvoegen)
+  })
+}
+zinnenSplitsen()
+```
 
 ### Bronnen
 Pit, C. (2020, 26 augustus). How to Capitalize the First Letter of Each Word in JavaScript – a JS Uppercase Tutorial. Geraadpleegd op 27 oktober 2020, van https://www.freecodecamp.org/news/how-to-capitalize-words-in-javascript/    
