@@ -23,6 +23,12 @@ Om verder te oefenen wil ik het antwoord 'Geen studieschuld' vervangen door 'n.v
       })
       console.log(filterData)
 ```
+### Tweede column cleanen
+##### Lege antwoorden verwijderen
+```javascript
+alleAntwoorden = getAnswerforQuestion(surveyAnswers,onderwerpNaam).filter(Boolean);
+```
+##### oefenen met simpelere data zodat ik de code begrijp
 
 ```javascript
 // Zin/antwoorden opsplitsen in array van woorden
