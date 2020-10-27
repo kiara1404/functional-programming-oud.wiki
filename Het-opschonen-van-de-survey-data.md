@@ -48,4 +48,7 @@ console.log(hoofdLetters.join(" "))
 ```
 
 
+### Bronnen
+Pit, C. (2020, 26 augustus). How to Capitalize the First Letter of Each Word in JavaScript – a JS Uppercase Tutorial. Geraadpleegd op 27 oktober 2020, van https://www.freecodecamp.org/news/how-to-capitalize-words-in-javascript/    
+
 
