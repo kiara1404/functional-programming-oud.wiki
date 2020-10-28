@@ -6,9 +6,10 @@
 
 
 **Elektrisch oplaadpalen in centrum gebied**    
-- Welke stad in Nederland biedt de meeste oplaadpalen aan in parkeergarages in het centrum    
+- Welke stad in Nederland biedt de meeste oplaadpalen aan in het centrum    
 - Welke parkeergarages bieden de meeste oplaadpalen aan?     
 - Welke zitten in een centrum gebied?    
+- Waar komen de oplaadpalen het meest voor (parkeerplaats of parkeergarages?)
 
 **Betalen**
 - Welk betaalmiddel wordt het meest gebruikt voor parkeren door heel Nederland?
