@@ -10,7 +10,7 @@
 - Welke parkeergarages bieden de meeste oplaadpalen aan?     
 - Welke zitten in een centrum gebied?    
 
-**Betaalmogelijkheden**
-- Welk betaalmiddel wordt het meest gebruikt door heel Nederland?
-- Zijn er verschillen in het meest gebruikte betaalmiddel per stad/gebied?
+**Betalen**
+- Welk betaalmiddel wordt het meest gebruikt voor parkeren door heel Nederland?
+- Zijn er verschillen in het meest gebruikte betaalmiddel voor parkeren per stad/gebied?
 - Welke parkeermogelijkheden in de steden accepteren nog contant geld als betaalmiddel? 
