@@ -7,7 +7,7 @@
 [Promises](https://github.com/kiara1404/functional-programming/wiki/Promises)   
 [Asynch/Await]() 
 
-## **ONDERZOEK **    
+## **ONDERZOEK**    
 [Verschillende invalshoeken/onderzoeksvragen]()
 
 ## **CLEAN DATA**   
