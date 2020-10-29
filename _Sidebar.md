@@ -1,7 +1,7 @@
 ## [**HOME**](https://github.com/kiara1404/functional_programming/wiki)    
 [Debrief]()
 
-## **TECHNISCHE ONDERZOEK**    
+## **TECHNISCH ONDERZOEK**    
 [Wat is Functional Programming?](https://github.com/kiara1404/functional-programming/wiki/Functional-programming)   
 [Map/Filter](https://github.com/kiara1404/functional-programming/wiki/Map()-en-Filter()-in-JavaScript)  
 [Promises](https://github.com/kiara1404/functional-programming/wiki/Promises)   
