@@ -8,7 +8,7 @@
 [Asynch/Await]() 
 
 ## **ONDERZOEK**    
-[Verschillende invalshoeken/onderzoeksvragen]()
+[Verschillende invalshoeken/onderzoeksvragen](https://github.com/kiara1404/functional-programming/wiki/Verschillende-invalshoeken-brainstorm)
 
 ## **CLEAN DATA**   
 [Verbinden met survey data](https://github.com/kiara1404/functional-programming/wiki/Het-verbinden-met-de-surveydata) 
