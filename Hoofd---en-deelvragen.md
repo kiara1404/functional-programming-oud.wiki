@@ -1,5 +1,5 @@
 #### Hoofdvraag
-Zijn parkeergarages met de meeste laadpalen innovatiever omdat er meer met mobiel betaald wordt?    
+In hoeverre zijn parkeergarages met de meeste laadpalen innovatiever omdat er meer met mobiel betaald wordt?    
 
 
 #### Deelvragen
