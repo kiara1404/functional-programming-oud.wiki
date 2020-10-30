@@ -8,7 +8,7 @@
 [Asynch/Await]() 
 
 ## **ONDERZOEK**    
-[Brainstorm](https://github.com/kiara1404/functional-programming/wiki/Verschillende-invalshoeken-brainstorm)
+[Brainstorm](https://github.com/kiara1404/functional-programming/wiki/Verschillende-invalshoeken-brainstorm)    
 [Hoofd -en deelvragen](https://github.com/kiara1404/functional-programming/wiki/Hoofd--en-deelvragen)
 
 ## **CLEAN DATA**   
