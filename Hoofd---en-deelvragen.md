@@ -14,3 +14,8 @@ Ik verwacht niet dat parkeergarages per se innovatiever zijn omdat er meer laadp
 Wel moet ik erbij zeggen dat ik verwacht dat in de grote steden  in de centrum gebieden de parkeergarages innovatiever kunnen zijn omdat er zoveel gebruik gemaakt wordt van deze garages, de ervaring snel en efficiënt gemaakt moet worden en mobiel betalen kan hiervoor zorgen.
     
 #### Welke dataset wil ik gaan gebruiken
+
+- [Betaalmethode Verkooppunt](https://opendata.rdw.nl/Parkeren/Open-Data-Parkeren-BETAALMETHODE-VERKOOPPUNT/j96a-7nhx). De variabelen die ik denk te gaan  gebruiken zijn `AreaID` en `PaymentMethod`
+- [Betaalmethode Gebied](https://opendata.rdw.nl/Parkeren/Open-Data-Parkeren-BETAALMETHODE-GEBIED/r3rs-ibz5/data). De variabelen die ik denk te gaan  gebruiken zijn `AreaID` en `PaymentMethod`
+- [Kaart Verkooppunten](https://opendata.rdw.nl/Parkeren/Open-Data-Parkeren-KAART-VERKOOPPUNTEN/p7er-xkyg). De variabelen die ik denk te gaan  gebruiken zijn `SellingPointDesc` en `Location`
+- [Specificaties Parkeergebied](https://opendata.rdw.nl/Parkeren/Open-Data-Parkeren-SPECIFICATIES-PARKEERGEBIED/b3us-f26s). De variabelen die ik denk te gaan  gebruiken zijn `AreaID`, `Capacity ` en `ChargingPointCapacity`
