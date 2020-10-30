@@ -9,6 +9,7 @@
 
 ## **ONDERZOEK**    
 [Verschillende invalshoeken/onderzoeksvragen](https://github.com/kiara1404/functional-programming/wiki/Verschillende-invalshoeken-brainstorm)
+[Hoofd -en deelvragen](https://github.com/kiara1404/functional-programming/wiki/Hoofd--en-deelvragen)
 
 ## **CLEAN DATA**   
 [Verbinden met survey data](https://github.com/kiara1404/functional-programming/wiki/Het-verbinden-met-de-surveydata) 
