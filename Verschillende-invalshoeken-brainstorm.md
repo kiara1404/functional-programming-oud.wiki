@@ -26,4 +26,4 @@ Ze noemden beide ook nog interessante vragen om te kunnen onderzoeken:
 - Zijn parkeergarages met de meeste laadpalen innovatiever omdat er meer met mobiel betaald wordt? (Chelsea)
 
 En als je kijkt naar wat Chelsea vermeldde, doet zij precies wat Jonah zei dat ik kon doen. Ik heb ook besloten om het onderwerp van Chelsea als hoofdvraag aan te nemen zodat ik zowel onderzoek kan doen naar parkeren en elektrisch opladen en betalingen.
-Voor specifieke hoofd -en deelvragen verwijs ik je graag naar de aparte pagina.
+Voor specifieke hoofd -en deelvragen verwijs ik je graag naar de [aparte pagina](https://github.com/kiara1404/functional-programming/wiki/Hoofd--en-deelvragen).
