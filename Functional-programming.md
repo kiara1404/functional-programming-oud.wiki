@@ -1,1 +1,3 @@
-hier komt info over fp
+### Wat is Functional Programming
+
+### Hoe heb ik Fuctional Programming toegepast?
