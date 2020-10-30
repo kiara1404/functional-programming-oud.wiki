@@ -1,5 +1,5 @@
 ## [**HOME**](https://github.com/kiara1404/functional_programming/wiki)    
-[Debriefing]()
+[Debriefing](https://github.com/kiara1404/functional-programming/wiki/Debriefing)
 
 ## **TECHNISCH ONDERZOEK**    
 [Functional Programming](https://github.com/kiara1404/functional-programming/wiki/Functional-programming)   
