@@ -13,5 +13,5 @@
 [Concept](https://github.com/kiara1404/functional-programming/wiki/Concept)
 
 ## **CLEAN DATA**   
-[Verbinden met survey data](https://github.com/kiara1404/functional-programming/wiki/Het-verbinden-met-de-surveydata) 
+[Verbinden met survey data](https://github.com/kiara1404/functional-programming/wiki/Het-verbinden-met-de-surveydata)    
 [Cleanen survey data](https://github.com/kiara1404/functional-programming/wiki/Het-opschonen-van-de-survey-data) 
