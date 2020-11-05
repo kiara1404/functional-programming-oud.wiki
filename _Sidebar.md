@@ -10,7 +10,7 @@
 ## **ONDERZOEK**    
 [Brainstorm](https://github.com/kiara1404/functional-programming/wiki/Verschillende-invalshoeken-brainstorm)    
 [Hoofd -en deelvragen](https://github.com/kiara1404/functional-programming/wiki/Hoofd---en-deelvragen)    
-[Concept](https://github.com/kiara1404/functional-programming/wiki/Concept)
+[Schetsen](https://github.com/kiara1404/functional-programming/wiki/Schetsen)
 
 ## **CLEAN DATA**   
 [Verbinden met survey data](https://github.com/kiara1404/functional-programming/wiki/Het-verbinden-met-de-surveydata)    
