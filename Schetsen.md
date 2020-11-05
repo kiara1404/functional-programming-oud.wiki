@@ -1,4 +1,4 @@
-## Wat wil ik laten zien?
+## Schetsen
 
 ### Landkaart met punten die laten zien waar de parkeergarages zitten met de meeste laadpalen     
 ![landkaart met aantal laadpalen per parkeergarages](https://github.com/kiara1404/functional-programming/blob/main/img/parkeergarage.png?raw=true)
