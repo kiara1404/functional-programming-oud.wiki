@@ -1,4 +1,5 @@
 Een promise is letterlijk een belofte in javascript. Je definieert wat je belooft en wat er gebeurd wanneer dit uitgevoerd wordt. 
+Het voordeel hiervan is dat wanneer je iets uitvoert wat lang(er) kan duren, de rest van de code gewoon verder uitgevoert kan worden in plaats van dat het op die handeling zou moeten wachten.
 
 ```javascript 
 let p = new Promise((resolve, reject) => { //definieer de promise
