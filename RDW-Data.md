@@ -51,3 +51,5 @@ Dit is de functie maar deze moet nog wel aangeroepen worden. Dat zie je al terug
 ```
 
 En deze staat binnen de scope van de getData() functie.
+Hierdoor ben ik erachter gekomen dat er 29 verschillende unieke waardes zijn. Deze moeten echter nog wel gecleand worden want er staat bijvoorbeeld ```coins``` en ```cash``` terwijl deze op hetzelfde neerkomen. 
+Ook staat er ```creditcard``` en ```visa```. 
