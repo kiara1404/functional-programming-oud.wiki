@@ -47,6 +47,7 @@ Dit is de functie maar deze moet nog wel aangeroepen worden. Dat zie je al terug
 ```javascript
 // hier wordt de functie die naar unieke waardes zoekt aangeroepen en de unieke waardes komen in de console
         const uniquePaymentValues = uniqueValues(paymentMethodArray)
+        console.log(uniquePaymentValues)
 ```
 
 En deze staat binnen de scope van de getData() functie.
